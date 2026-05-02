@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+streamlit
+pypdf
+rank-bm25
+python-dotenv
+tiktoken
