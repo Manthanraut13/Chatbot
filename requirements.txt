@@ -1,9 +1,11 @@
 langchain
 langchain-community
 langchain-groq
+langchain-ollama
 faiss-cpu
 streamlit
 pypdf
 rank-bm25
 python-dotenv
 tiktoken
+ddgs
