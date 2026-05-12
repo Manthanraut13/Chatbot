@@ -9,3 +9,6 @@ rank-bm25
 python-dotenv
 tiktoken
 ddgs
+fastapi
+uvicorn
+python-multipart
